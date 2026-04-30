@@ -1,0 +1,23 @@
+# Core — AutoGen Multi-Agent Framework
+pyautogen>=0.2.0,<0.8.0
+openai>=1.0.0
+
+# Web Server
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+httpx>=0.26.0
+
+# Async & Networking
+aiohttp>=3.9.0
+aiosmtplib>=3.0.0
+
+# Data & Parsing
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+
+# Monitoring (optional)
+prometheus-client>=0.19.0
+
+# Development
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
